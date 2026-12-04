@@ -173,17 +173,17 @@
 .side {
   overflow: hidden;
   padding: 14px 22px 10px;
-  border-top: 4px solid;
   border-radius: 14px;
   background: var(--panel);
 }
 
+/* a faint shade of the team colour */
 .side.red {
-  border-color: var(--red);
+  background: color-mix(in srgb, var(--red) 4%, var(--panel));
 }
 
 .side.blue {
-  border-color: var(--blue);
+  background: color-mix(in srgb, var(--blue) 4%, var(--panel));
 }
 
 .side:not(.won) {
